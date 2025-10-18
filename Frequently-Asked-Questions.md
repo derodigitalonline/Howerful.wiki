@@ -10,4 +10,4 @@ The core loop is adding tasks to your Quadrant Matrix, checking them off once co
 
 **What's up with the quadrant layout for task tracking?**
 <br>
-Howerful incorporates the Eisenhower Matrix strategy to maximize productivity and enjoyment for those that tend to get disorganized, cluttered, or overwhelmed with everyday tasks. The matrix is split into four quadrants: 1)DO NOW, 2)SCHEDULE, 3)DELEGATE, and 4)ELIMINATE. You can type out tasks, hit Enter, and then use your arrow keys to choose which quadrant that task falls into.
+Howerful incorporates the Eisenhower Matrix strategy to maximize productivity and enjoyment for those that tend to get disorganized, cluttered, or overwhelmed with everyday tasks. The matrix is split into four quadrants: 1) DO NOW, 2) SCHEDULE, 3) DELEGATE, and 4) ELIMINATE. You can type out tasks, hit Enter, and then use your arrow keys to choose which quadrant that task falls into.
